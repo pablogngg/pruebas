@@ -1,0 +1,56 @@
+*{
+	box-sizing:border-box;
+	margin: 0;
+}
+header{
+	padding: 20px 50px;
+	display:flex;
+	align-items: center;
+	justify-content: space-between;
+	background-color:#020c1b;
+	border-bottom: 3px solid #64ffda;
+}
+
+.logo{
+	color: #64ffda;	
+}
+
+
+header nav ul{
+	list-style-type: none;
+	display: flex;
+	gap: 30px;
+	transition:color 0.4;
+}
+.formulario{
+	display: flex;
+	flex-direction: column;
+}
+
+header nav a{
+	transition: color 0.4s;
+	font-weight:bold;
+	color: white;
+	text-decoration: none;
+}
+
+header nav a:hover{
+	color: #64ffda;
+}
+
+.seccion1{
+	display: grid;
+	grid-template-columns: 1fr 2fr;
+}
+
+form{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 3px;
+}
+
+.tarjeta{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
